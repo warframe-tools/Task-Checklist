@@ -128,6 +128,20 @@
                     "icon": "syndicates/HexIcon.png",
                     "location": "Höllvania Central Mall",
                     "prereq": "The Hex (Quest)"
+                },
+                {
+                    "id": "daily_world_syndicate_fornax",
+                    "title": "Fornax Alliance",
+                    "icon": "syndicates/FactionFornax.png",
+                    "location": "Fornax (Fonties in any hub)",
+                    "prereq": "Tau (Quest)"
+                },
+                {
+                    "id": "daily_world_syndicate_cleaving_glaive",
+                    "title": "The Cleaving Glaive",
+                    "icon": "syndicates/SyndicateGlaive.png",
+                    "location": "World-Seeder Oasis, Perita",
+                    "prereq": "Tau (Quest)"
                 }
             ]
         },
@@ -161,6 +175,13 @@
             "text": "Complete daily Steel Path missions for Steel Essence.",
             "icon": "SteelEssenceIcon.png",
             "prereq": "Steel Path unlocked"
+        },
+        {
+            "id": "daily_tau_steel_path_incursions",
+            "title": "Tau Steel Path Incursions",
+            "text": "Complete daily Tau Steel Path Incursions (watch for the Hokra Brothers instead of Acolytes).",
+            "icon": "SteelEssenceIcon.png",
+            "prereq": "Steel Path unlocked & Tau (Quest)"
         },
         {
             "id": "daily_kim_parent",
@@ -586,6 +607,15 @@
                     "location": "Yuvan Peak, Earth",
                     "npc": "Cephalon Melica",
                     "prereq": "Angels of the Zariman &amp; Whispers in the Walls"
+                },
+                {
+                    "id": "weekly_catulast_aya",
+                    "title": "Catulast",
+                    "text": "Trade Distilled Lashali for the 3 weekly Aya bundles (5/10/15 Aya).",
+                    "icon": "Catulast.png",
+                    "location": "World-Seeder Oasis, Perita",
+                    "npc": "Catulast",
+                    "prereq": "Tau (Quest)"
                 }
             ]
         }
