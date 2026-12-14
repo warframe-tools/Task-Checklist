@@ -4,14 +4,13 @@
 
 Have feedback or have an idea for a new feature? Please use **GitHub Discussions**!
 
-1.  **Go to Discussions:** Navigate to the [Discussions](https://github.com/warframe-tools/Task-Checklist/discussions) tab of this repository.
-2.  **Choose a Category:** Select the most appropriate category (e.g., "Ideas" for feature requests, "Q&A" for questions, "General" for feedback, or create a new discussion if unsure).
-3.  **Start Discussion:** Click "New discussion".
-4.  **Describe:**
+1.  **Go to Discussions:** Navigate to the [Issues](https://github.com/warframe-tools/Task-Checklist/issues) tab of this repository.
+2.  **New Issue:** Click on *New Issue* and choose *Feature Request* from the list.
+3.  **Describe:**
     * Provide a clear and concise title.
     * **For Features:** Explain the feature clearly and why it would be useful.
     * **For Feedback:** Share your thoughts!
-5.  **Submit:** Click "Start discussion".
+4.  **Submit:** Click "Create".
 
 ## Reporting Issues (Bugs)
 
@@ -51,6 +50,6 @@ You must disclose any use of AI that went in to preparing your pull request by *
 **In all cases** you are responsible for the functionality and correctness of any code you submit.
 Whether or not you use AI, you must understand and be prepared to explain any line of code that you change. "Vibe coding" is not welcome here.
 
-**Do not** use AI for image generation.
+**Do NOT** use AI for image generation.
 
 Code reviews should be based on the quality of the code, not its origin.
