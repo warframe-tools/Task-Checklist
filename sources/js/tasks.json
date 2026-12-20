@@ -616,6 +616,15 @@
                     "location": "World-Seeder Oasis, Perita",
                     "npc": "Catulast",
                     "prereq": "Tau (Quest)"
+                },
+                {
+                    "id": "weekly_natahgasa",
+                    "title": "Natahgasa",
+                    "text": "Trade Tau resources at Natahgasa on rare items (Kuva, Archon Shards, Omni Forma).",
+                    "icon": "SentientFactionIcon.png",
+                    "location": "Natahgasa",
+                    "npc": "Natahgasa",
+                    "prereq": "Tau (Quest) &amp; Rank 5 Fornax Alliance"
                 }
             ]
         }

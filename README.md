@@ -7,7 +7,7 @@ A simple, client-side web application to help Warframe players track their daily
 
 ## Pages Updates
 
-The hosted version of this application will be updated (if changes are made) on the weekly reset (00:00 UTC) to avoid resets to the application. To avoid any accidental resets of your progress, please fork this repository and host it yourself, or download the source package from the latest release and use it locally (and make sure to update it weekly with any changes if needed). Check out the [How to Use](#how-to-use) section for more information.
+The hosted version of this application will be updated when a new release happens. The application is setup to not remove local saved information, and *should* work across versions. To avoid any accidental resets of your progress, please fork this repository and host it yourself, or download the source package from the latest release and use it locally (and make sure to update it when a release is published). Check out the [How to Use](#how-to-use) section for more information.
 
 ## Description
 
@@ -27,7 +27,7 @@ This tool provides checklists for common recurring activities in Warframe. It sa
     * **Hide Individual Tasks:** Each task has an eye icon (👁️) to hide it from view. Hidden tasks are saved and persist across sessions.
     * **Hide Entire Sections:** If all tasks within a section are individually hidden, a "Hide Section" button will appear on the section header, allowing you to manually hide the entire section. This state is also saved.
 * **Local Progress Saving:** Your checked tasks, hidden task preferences, and notification settings are saved directly in your browser's local storage.
-    * **Version-Aware Storage:** Save data now persists across minor and patch updates (e.g., v2.0.x, v2.1.x, v2.3.x). A new save file is only created on major version changes (e.g., v2.x.x to v3.0.0).
+    * **Version-Aware Storage:** Save data now persists across all major and minor versions.
 * **Dynamic Timers & Resets:**
     * **Automatic Daily/Weekly Resets:**
         * Daily tasks reset automatically after 00:00 UTC.
